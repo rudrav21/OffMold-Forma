@@ -76,6 +76,15 @@ Apply randomness strictly to organic craft layers (curves, loops, knot placement
 
 ---
 
+## 2.5 Runtime Safety Checklist (Canvas, Scroll Reveals & Dual-Theme)
+
+- **Canvas pointer hygiene:** Never attach `pointermove`/`pointerdown` to a parent with `pointer-events-none`. Bind bounds-checked listeners to `window` (and `pointerleave`/`blur` to `document`/`window`), divide pointer offsets by any CSS scroll scale (`width / rect.width`), and keep the `<canvas>` itself `pointer-events-none` so UI controls stay clickable.
+- **Canvas sizing:** Pair `window.resize` with a `ResizeObserver` on the host element and safe viewport fallbacks so canvases never lock at `0x0` during mount or font load.
+- **No stuck reveals:** Never bind `whileInView` with high `amount` thresholds (`>= 0.25`) to a child already translated outside an `overflow-hidden` clip. Attach `useInView(ref, { once: true, amount: 0.05 })` to the **untransformed outer wrapper**, keep offsets moderate (`<= 36%`), and save motion budget for 1–2 bold kinetic moments instead of blanketing every heading.
+- **Dual-theme token parity:** When CSS overrides remap Tailwind base hex classes (e.g., `.bg-[#F6F7F2]`), opacity variants (`.bg-[#F6F7F2]/92`) are left unmapped and create invisible text. Always pair foreground and background via semantic CSS variables or inline theme tokens.
+
+---
+
 ## 3. Scroll Choreography Skeletons
 
 ### 3.A GSAP Sticky-Stack

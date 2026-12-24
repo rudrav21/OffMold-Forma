@@ -35,8 +35,14 @@ These four sketches show why Snitch must judge **against project intent**, never
 
 ---
 
-## 3. Verdict & Cycle Calibration
+## 3. Verdict, Live Checks & Cycle Calibration
 
+- **Same-context limitation:** Same-context review (without a fresh evaluator subagent or rendered browser evidence) is a **code/static sanity check only — never visual QA**.
+- **4 Mandatory Live Checks** (via Playwright `audit_page.py` or a delegated `browser` subagent, including after fast-path single-component edits):
+  1. **Light & dark screenshots** (when dual-mode exists) — catch contrast inversions and unmapped opacity overrides.
+  2. **Mid-scroll frames** — catch stuck-invisible or clipped scroll reveals.
+  3. **One real pointer/click test** — verify interactive heroes, canvases, monuments, and tabs actually respond.
+  4. **Box-reflex & energy check** — compare rendered output against `.offmold/direction.md` (`Energy & anti-tone`, `Box budget & spatial break`).
 - **`PASS`:** Zero `BLOCKER` or `MAJOR` objective defects; visual execution aligns credibly with `.offmold/direction.md`. Explicitly disclose any `MANUAL REVIEW` or `SKIPPED` checks.
 - **`REFINE`:** Intent matches the brief, but localized defects (contrast, hierarchy, overflow, spacing, copy policy) can be fixed without rethinking the concept.
 - **`PIVOT` (recommendation only):** Fundamental mismatch between rendered experience and **project intent / `.offmold/direction.md`** — never triggered merely by subjective taste disagreement. Requires **explicit user approval** before redesigning.
