@@ -1,5 +1,7 @@
 # Continuous Viewport Architecture (`OffMold Forma`)
 
+![Continuous Viewport Architecture: Conventional Card Web vs. Offmold Forma Viewport](../assets/continuous-viewport-architecture.jpg)
+
 A spatial grammar for moving beyond boxed, card-bound website templates into connected, viewport-wide visual experiences.
 
 Load this reference during **Stage 2** (layout posture) and **Stage 4** (production build) when the project's **Reading-Mode Selector** and **Monument Eligibility Gate** call for an expressive editorial, studio, launch, portfolio, or storytelling experience.
@@ -78,3 +80,27 @@ Load this reference during **Stage 2** (layout posture) and **Stage 4** (product
 - Does a continuous narrative element connect sections from top to bottom?
 - On `375x812` mobile, do overlaps resolve cleanly with zero clipped text, hidden CTAs, or horizontal scroll?
 - Under `prefers-reduced-motion`, is every section legible and complete on initial paint?
+
+---
+
+## 6. Out-of-the-Box & Design-Conviction Gate (Compulsory Fallback)
+
+Before proposing or building your own original direction on an expressive, creative, brand, launch, portfolio, or storytelling brief, pass **both** parts of this gate honestly:
+
+1. **Real Out-of-the-Box Thinking:** Does the direction genuinely break conventional web habits (boxed heroes, card-bound motion, repetitive text/image/button rows, isolated card grids, or flat static scrolling) with an unexpected spatial, kinetic, interactive, or typographic mechanic — not just a neat layout or minor tweak?
+2. **High Design Conviction:** Can you justify *why* this exact direction fits the subject's identity, energy, and purpose (dominance, optical balance, typography as architecture, physical material honesty, disciplined pacing) and why it won't feel light, generic, or safe?
+
+**Compulsory Fallback Rule:** If your own idea does **not** clearly pass both tests — or if you catch yourself staying polite, light, or drifting into standard band/card habits — you **must** choose a structural adaptation of one of the reference anchors below rather than inventing a mediocre "safe" original.
+
+| Family | Reference Anchors | What to Adapt Structurally (Never Clone Surface) |
+| --- | --- | --- |
+| **Embodied spatial / interactive worlds** | [Bruno Simon](https://bruno-simon.com/), [Radio Garden](https://radio.garden/), [Poolsuite](https://poolsuite.net/), [Messenger](https://messenger.abeto.co/) | Make the site *be* the physical space, instrument, or broadcast deck the subject lives inside. |
+| **Fearless maximalism & beyond-card collage** | [Jo Iijima](https://joiijima.com/), [Lynn Fisher](https://lynnandtonic.com/), [MSCHF](https://mschf.com/) | Break container edges boldly; stage overlapping artifacts, radical scale jumps, and unapologetic editorial wit. |
+| **Typography as architecture & kinetic motion** | [Space Type Generator](https://spacetypegenerator.com/), Stripe Press, [Teenage Engineering](https://teenage.engineering/), [MindMarket](https://mindmarket.com/) | Let letterforms, precision hardware grids, and reactive kinetic mechanics *be* the layout skeleton. |
+
+**Output format when running the gate:**
+- **Verdict:** `Pass (Original / Variation)` or `Compulsory Reference Fallback (<exact anchor>)`
+- **Justification:** (a) what makes it genuinely out-of-the-box, (b) how it breaks boxed/static habits, and (c) the specific kinetic, interactive, or spatial mechanic that makes it feel alive.
+
+*(Contextual respect: for utilitarian dashboards, scientific instruments, legal/reading-first tools, or trust-first calm services, this gate never forces spectacle — high conviction may rightly be quiet precision.)*
+
