@@ -208,6 +208,10 @@ def main():
             summary = " | ".join(f"{k}={v}" for k, v in pinch.items())
             print(f"arche_pinch: {summary}")
 
+    rules = data.get("hard_rules", [])
+    if rules:
+        print("rules: NO boxed card soup · NO messy gradients · NO colliding fixed headers/modals")
+
     if not args.no_log:
         try:
             history.add(

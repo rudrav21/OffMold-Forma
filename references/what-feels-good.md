@@ -1,10 +1,18 @@
 # What Makes a Website Look & Feel Good (Field Guide)
 
-Read this before designing or building any site with **`offmold-forma`**. Every rule below comes directly from visually inspecting **21 real websites (`17` kept, `4` skipped; 48 live screenshots)** — not abstract design-school theory.
+Read this before designing or building any site with **`offmold-forma`**. Every rule below comes directly from visually inspecting **43 real websites** across Round 1 (21 decided: `17` kept, `4` skipped; 48 screenshots) and Round 2 (22 captured; 42 key frames).
 
 ---
 
-## 1. Space & Containment (Stop Putting Everything in Boxes)
+## 0. Two Non-Negotiable Laws (Read First)
+- **Kill boxes & containers:** Stop wrapping everything in rounded boxes, white cards on grey, bordered feature panels, or drop-shadow containers. Place text **directly on the open canvas** and organize with **whitespace, scale contrast, `1px` hairlines, or drafting grids** (`+` crosshairs, dot matrix, graph paper).
+- **Kill messy gradients:** Default to **100% flat solid colors** (stark light, deep matte dark, warm `#FFFEF2` ivory, or vibrant flat square mattes). No purple/blue glow blobs, no CSS gradient backgrounds, no gradient buttons, no gradient text. *(Only exception: explicit user request or one tight continuous SVG ribbon path.)*
+
+---
+
+## 1. Drafting Systems & Zero-Box Containment
+- **Structural coordinate grids beat card wrappers:** `1px` dark grids with tiny `+` crosshair intersections (OFF+BRAND), continuous faint dot-grid matrix flowing across light & dark bands (Nothing), crisp `#EAEAEA` graph-paper canvas (Flim), or one dead-center blue `+` crosshair on a solid neon circle (Rauno).
+- **Unify varied content with one ruthless flat frame:** vibrant solid-color `0px` square mattes (The Pudding), warm `#FFFEF2` parchment + sharp `0px` `#333` bars (Aesop), or `1px solid #2A2A2A` rules + `a. / b. / c. [+]` index markers (Are.na).
 - **Zero SaaS card wrappers:** Text sits straight on the open canvas. Drop-shadow cards, nested rounded borders, and uniform boxed grids immediately read as cheap templates.
 - **Deliberate emptiness is confidence:** Leaving `50–80%` open canvas on expressive views makes the few visible elements feel monumental (Aristide ~80% void, Cargo ~75% void, Studio Freight sparse holes inside an orbiting grid).
 - **Two clean edge grammars — never muddy middle ground:**
@@ -45,6 +53,7 @@ A site feels unforgettable when it commits to **one unmistakable structural move
 
 ## 6. Motion Feel (Heavy, Smooth, Intentional)
 - **Quiet luxury beats bouncy UI confetti:** silky inertial scrolling (Lenis), subtle depth shifts, one dramatic scroll-scale/tilt intrusion (Lusion), focus-to-color swells (Aristide), zero jittery fade-ups plastered on every paragraph.
+- **Fixed-chrome & modal hygiene:** Fixed/sticky headers must never collide with headlines or logos mid-scroll (caught on OFF+BRAND & A24). Never cover hero search/CTAs with cookie dialogs or double-stack region + consent modals (caught on Flim, Nothing, Polestar).
 - **Reliability beats spectacle:** never trap visitors behind a non-skippable preloader (Lusion live stall), never let scroll-coupled WebGL stall scrolling (Stripe Press), and never drop scannable DOM text unless building an explicit interactive toy (Bruno Simon).
 
 ## 7. The Core Reality Check (Why Craft Beats Compliance)

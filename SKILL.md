@@ -13,6 +13,15 @@ Standing rules from the user (`CLAUDE.md`, `AGENTS.md`, memory, or explicit prom
 
 ---
 
+## Hard Anti-Slop Laws (Always On)
+
+1. **NO Boxes / Container Soup:** Put text, headings, metrics, lists, and media **straight on the open canvas**. Separate sections with **open whitespace, scale jumps, `1px` hairline dividers, or drafting grids (`+` crosshairs / dot matrix / graph paper)** — never wrap content inside nested rounded cards, tinted boxes, or drop-shadow panels unless the user explicitly asks for cards.
+2. **NO Messy Gradients:** Use **flat solid surfaces, crisp light/dark polarity, solid color mattes, or real photography**. **Ban** background linear/radial gradients, blurred glow blobs, gradient buttons, and gradient text fills. *(Only exception: the user explicitly requests a gradient, or the single continuous `cobalt-to-cyan-thread` vector ribbon when rolled.)*
+3. **Zero Colliding Chrome & Zero Double Modals:** Fixed/sticky headers must never overlap headlines or logos mid-scroll, and never stack cookie + region modals over the hero.
+4. **Hard Reliability Floor:** Never hard-gate behind a non-skippable preloader, never sacrifice scannable DOM text unless building an explicit interactive toy, never let heavy WebGL stall scrolling, and honor `prefers-reduced-motion` + WCAG AA contrast.
+
+---
+
 ## Companion Files (Inside This Skill Folder)
 
 - `references/what-feels-good.md` — **mandatory read before building**: field guide of what actually makes websites feel extraordinary (space, one spatial hook, type as architecture, color polarity, peripheral chrome, motion feel, and priority order over mechanical rule-counting).

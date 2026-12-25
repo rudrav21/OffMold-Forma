@@ -1,6 +1,11 @@
 {
-  "version": "1.0",
-  "source": "offmold revolution — 21 decided (17 kept, 4 skipped), 48 live screenshots",
+  "version": "2.0",
+  "source": "offmold revolution — 43 visually inspected websites (Round 1: 17 kept/4 skipped + Round 2: 22 sites)",
+  "hard_rules": [
+    "NO boxed card soup: place text and media directly on the open canvas; organize with whitespace, scale jumps, 1px hairline rules, or drafting grids (+ crosshairs, dot matrix, graph paper).",
+    "NO messy gradients: use flat solid surfaces, decisive polarity, solid color mattes, or real photography. Ban background linear/radial gradients, blurred glow blobs, gradient buttons, and gradient text.",
+    "NO colliding fixed headers or double-stacked cookie/region modals covering heroes (caught on OFF+BRAND, A24, Flim, Nothing, Polestar)."
+  ],
   "skip_bans": [
     "No pure game-gimmick worlds when visitors came to read, evaluate, or act (Bruno Simon skip).",
     "No noisy visual chaos or clashing effects with no clear focal anchor (Studio Dumbar / Nous skip).",
@@ -97,9 +102,65 @@
         "energies": ["quiet", "sharp"],
         "jobs": ["product", "showcase", "utility"],
         "polarity_pref": ["dark", "light"]
+      },
+      {
+        "id": "horizontal-poster-deck",
+        "label": "Matte grey outer frame holding white poster slides translated horizontally on vertical wheel scroll, with one solid neon disc and dead-center + crosshair",
+        "origin": "Rauno Freiberg",
+        "energies": ["quiet", "sharp", "playful"],
+        "jobs": ["portfolio", "showcase", "editorial"],
+        "polarity_pref": ["light"]
+      },
+      {
+        "id": "crosshair-drafting-grid",
+        "label": "Continuous 1px architectural grid with tiny + crosshair intersections, zero card boxes, pure drafting precision",
+        "origin": "OFF+BRAND",
+        "energies": ["sharp", "quiet", "atmospheric"],
+        "jobs": ["portfolio", "product", "utility", "showcase"],
+        "polarity_pref": ["dark", "light"]
+      },
+      {
+        "id": "solid-color-matte-archive",
+        "label": "Dark canvas unifying eclectic media inside vibrant flat 0px square solid-color mattes (no borders, no gradients)",
+        "origin": "The Pudding",
+        "energies": ["playful", "sharp"],
+        "jobs": ["editorial", "showcase", "portfolio"],
+        "polarity_pref": ["dark"]
+      },
+      {
+        "id": "dot-grid-matrix-canvas",
+        "label": "Continuous faint dot-grid matrix running seamlessly through both light hardware strips and dark photo banners",
+        "origin": "Nothing",
+        "energies": ["sharp", "quiet", "atmospheric"],
+        "jobs": ["product", "showcase", "utility"],
+        "polarity_pref": ["light", "dark"]
+      },
+      {
+        "id": "graph-paper-canvas",
+        "label": "Crisp pale graph-paper drafting ground anchoring floating monochrome stills and a frosted command search bar",
+        "origin": "Flim",
+        "energies": ["sharp", "quiet", "playful"],
+        "jobs": ["product", "utility", "editorial", "showcase"],
+        "polarity_pref": ["light"]
+      },
+      {
+        "id": "oversized-arrow-action-rows",
+        "label": "Full-width stacked giant arrow-terminated link rows (black active, muted secondary) divided by 1px hairlines",
+        "origin": "Polestar",
+        "energies": ["quiet", "sharp"],
+        "jobs": ["product", "editorial", "utility"],
+        "polarity_pref": ["light"]
       }
     ],
     "surface_polarity": [
+      {
+        "id": "parchment-ivory",
+        "polarity": "light",
+        "ground": "#fffef2",
+        "ink": "#252525",
+        "muted": "#66635a",
+        "label": "Warm parchment ivory (#fffef2) with deep espresso-charcoal ink (#252525)"
+      },
       {
         "id": "ice-white",
         "polarity": "light",
