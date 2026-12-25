@@ -15,10 +15,17 @@ export function MarginChrome({
   sfxOn,
   onToggleSfx,
   onRoll,
+  onJump,
 }: MarginChromeProps) {
   return (
     <div className="margin-status">
-      <span>[ {theme.code} · {theme.label.toUpperCase()} ]</span>
+      <button
+        type="button"
+        className="margin-status-btn is-accent"
+        onClick={() => onJump('download')}
+      >
+        [ GET SKILL ]
+      </button>
       <a
         href={GITHUB_URL}
         target="_blank"
@@ -36,7 +43,7 @@ export function MarginChrome({
         [ SFX {sfxOn ? 'ON' : 'OFF'} ]
       </button>
       <button type="button" className="margin-status-btn" onClick={onRoll}>
-        [ R ] ROLL
+        [ {theme.code} · R ]
       </button>
     </div>
   );

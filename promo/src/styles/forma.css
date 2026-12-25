@@ -1884,3 +1884,256 @@ body::-webkit-scrollbar {
     left: 20px !important;
   }
 }
+
+/* =====================================================================
+   BIG OPEN-CANVAS SKILL DOWNLOAD & INSTALL SECTION (ACT X)
+   Zero boxes · zero gradients · 1px hairline architecture!
+   ===================================================================== */
+
+.margin-status-btn.is-accent {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+  font-weight: 600;
+}
+
+.download-section {
+  position: relative;
+  z-index: 4;
+  width: 100%;
+  background-color: var(--ground);
+  color: var(--ink);
+  border-top: 1px solid var(--accent);
+  padding: 108px 98px 112px 64px;
+}
+
+.download-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+  padding-bottom: 44px;
+  border-bottom: 1px solid var(--hairline);
+  margin-bottom: 52px;
+  flex-wrap: wrap;
+}
+
+.download-title {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(3.4rem, 7.6vw, 6.8rem);
+  line-height: 0.88;
+  letter-spacing: -0.035em;
+}
+
+.download-title em {
+  font-style: italic;
+  color: var(--ink);
+}
+
+.download-cta-cluster {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+
+.download-primary-btn {
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  background-color: var(--accent);
+  color: #fffef2;
+  padding: 18px 34px;
+  border-radius: 0;
+  display: inline-block;
+  transition: opacity 0.2s ease;
+}
+
+.download-primary-btn:hover {
+  opacity: 0.88;
+}
+
+.download-secondary-btn {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink);
+  border-bottom: 1px solid var(--ink);
+  padding: 16px 0;
+  display: inline-block;
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.download-secondary-btn:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.download-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 64px;
+  align-items: start;
+}
+
+.download-install-col {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.download-block {
+  border-top: 1px solid var(--hairline);
+  padding-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.download-block-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.download-os-toggle {
+  display: flex;
+  gap: 16px;
+}
+
+.download-code-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  border-left: 2px solid var(--accent);
+  padding: 8px 0 8px 16px;
+}
+
+.download-code {
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--ink);
+  word-break: break-all;
+}
+
+.download-copy-btn {
+  flex-shrink: 0;
+}
+
+.download-prompt-text {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 20px;
+  line-height: 1.45;
+  color: var(--ink);
+  border-left: 2px solid var(--hairline);
+  padding-left: 16px;
+}
+
+.download-trigger-line {
+  font-family: var(--serif);
+  font-size: 19px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.download-trigger-line code {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--ink);
+  border-bottom: 1px solid var(--hairline);
+  padding: 0 2px;
+}
+
+.download-manifest-col {
+  border-top: 1px solid var(--hairline);
+  padding-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.download-manifest-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.download-manifest-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.download-manifest-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.download-file-path {
+  display: block;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.download-file-role {
+  display: block;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 15px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.download-file-size {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.download-works-with {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-top: 6px;
+}
+
+.download-compat-line {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: 0.05em;
+}
+
+@media (max-width: 1024px) {
+  .download-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+}
+
+@media (max-width: 780px) {
+  .download-section {
+    padding: 72px 20px 80px 20px !important;
+  }
+
+  .download-primary-btn {
+    width: 100%;
+    text-align: center;
+  }
+}

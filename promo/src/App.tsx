@@ -26,6 +26,7 @@ import { SevenAxesGallery } from './components/SevenAxesGallery';
 import { RejectionFilmstrip } from './components/RejectionFilmstrip';
 import { PatagoniaQuarryBand } from './components/PatagoniaQuarryBand';
 import { GenomeCasterStudio } from './components/GenomeCasterStudio';
+import { SkillDownloadSection } from './components/SkillDownloadSection';
 import { FooterStamp } from './components/FooterStamp';
 
 const STORY_CHAPTERS: StoryChapter[] = [
@@ -38,6 +39,7 @@ const STORY_CHAPTERS: StoryChapter[] = [
   { id: 'anatomy', roman: 'VII', label: 'Strata' },
   { id: 'axes', roman: 'VIII', label: 'Axes' },
   { id: 'caster', roman: 'IX', label: 'Poster' },
+  { id: 'download', roman: 'X', label: 'Install' },
 ];
 
 export function App() {
@@ -291,6 +293,8 @@ export function App() {
           onChangeEnergy={handleChangeEnergy}
           onRoll={handleRoll}
         />
+
+        <SkillDownloadSection />
       </main>
 
       <FooterStamp
