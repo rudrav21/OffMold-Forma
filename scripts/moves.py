@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+"""Show or record recent off-default main moves for offmold-arche."""
+
 import argparse
 import sys
 
@@ -18,11 +20,11 @@ def main():
     if args.action == "add":
         text = " ".join(args.text).strip()
         if not text:
-            sys.exit("add needs the move, for example: moves.py add \"poster: x-ray method, deep blue ground\"")
+            sys.exit('add requires a move, e.g.: moves.py add "poster: x-ray method, deep blue ground"')
         try:
             history.add({"type": "move", "move": text})
         except OSError as e:
-            sys.exit(f"could not save the move: {e}")
+            sys.exit(f"could not save move: {e}")
         print(f"saved: {text}")
         return
     rows = [r for r in history.load("move") if isinstance(r.get("move"), str)][-args.last:]

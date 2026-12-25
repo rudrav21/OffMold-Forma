@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+"""Non-repeating creative seed generator for offmold-arche (1:1 parity)."""
+
 import argparse
 import random
 import sys
@@ -25,6 +27,7 @@ def pick(axis, items):
     avoid = set(RECENT.get(axis, [])[: len(items) // 2])
     fresh = [i for i in items if i not in avoid]
     return rng.choice(fresh or items)
+
 
 METHOD_FAMILIES = {
     "hand and print": [
@@ -155,6 +158,7 @@ REGION = [
     "Kazakhstan", "the Basque Country", "Tasmania", "Cuba", "Bangladesh", "the American Midwest",
     "Iran", "Croatia", "Colombia", "Taiwan", "Egypt", "Norway", "Bolivia", "Uzbekistan",
 ]
+
 NO_ANCHOR = [
     "no single object, build it from a pattern of the place",
     "no single object, only type",
@@ -169,6 +173,7 @@ FIXED_COLOR = {
     "weather radar map", "e-ink display", "thermal receipt printer", "photocopy zine",
     "LED dot matrix", "airport departure board", "security camera still",
 }
+
 CLASH = [
     ({"layout": "the text is the image"}, {"type": "no type at all if allowed"}),
     ({"layout": "the text is the image"}, {"type": "only small type"}),
@@ -270,9 +275,9 @@ def main():
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser()
     ap.add_argument("kind", nargs="?", default="visual", choices=["visual", "text", "idea"])
-    ap.add_argument("--only", help="roll one axis again, for example --only method")
-    ap.add_argument("--keep", action="append", default=[], help="an axis you keep, for example --keep \"method=x-ray image\"")
-    ap.add_argument("--no-log", action="store_true", help="do not save this seed to the history")
+    ap.add_argument("--only", help="roll one axis again, e.g. --only method")
+    ap.add_argument("--keep", action="append", default=[], help='an axis you keep, e.g. --keep "method=x-ray image"')
+    ap.add_argument("--no-log", action="store_true", help="do not save this seed to history")
     args = ap.parse_args()
     load_recent()
     keep = {}
@@ -298,7 +303,7 @@ def main():
         try:
             history.add({"type": "seed", "kind": args.kind, "seed": seed})
         except OSError as e:
-            print(f"could not save the seed to the history: {e}", file=sys.stderr)
+            print(f"could not save seed to history: {e}", file=sys.stderr)
 
 
 if __name__ == "__main__":

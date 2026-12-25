@@ -1,3 +1,5 @@
+"""Persistent JSONL history store for offmold-arche seeds and main moves."""
+
 import json
 import os
 import shutil
@@ -13,9 +15,9 @@ def state_dir():
 
 
 def history_path():
-    custom = os.environ.get("ANTIALGORITHM_HISTORY")
+    custom = os.environ.get("OFFMOLD_ARCHE_HISTORY")
     if not custom:
-        return os.path.join(state_dir(), "antialgorithm", "history.jsonl")
+        return os.path.join(state_dir(), "offmold-arche", "history.jsonl")
     custom = os.path.abspath(os.path.expanduser(custom))
     if os.path.isdir(custom):
         return os.path.join(custom, "history.jsonl")
@@ -23,7 +25,7 @@ def history_path():
 
 
 PATH = history_path()
-OLD_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "history.jsonl")
+LEGACY_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "history.jsonl")
 LIMIT = 300
 LOCK_WAIT = 15
 LOCK_STALE = 10
@@ -47,7 +49,7 @@ def acquire(lock):
         except (FileNotFoundError, PermissionError):
             pass
         time.sleep(0.02)
-    raise TimeoutError(f"could not create the lock file {lock} within {LOCK_WAIT} s")
+    raise TimeoutError(f"could not create lock file {lock} within {LOCK_WAIT} s")
 
 
 def release(lock):
@@ -76,14 +78,14 @@ def read_text():
 
 
 def migrate():
-    if os.path.exists(PATH) or not os.path.exists(OLD_PATH):
+    if os.path.exists(PATH) or not os.path.exists(LEGACY_PATH):
         return
     os.makedirs(os.path.dirname(PATH), exist_ok=True)
     lock = PATH + ".lock"
     acquire(lock)
     try:
         if not os.path.exists(PATH):
-            shutil.copyfile(OLD_PATH, PATH)
+            shutil.copyfile(LEGACY_PATH, PATH)
     finally:
         release(lock)
 
@@ -113,7 +115,7 @@ def load(kind=None):
         migrate()
         rows = read()
     except OSError as e:
-        print(f"could not read the history: {e}", file=sys.stderr)
+        print(f"could not read history: {e}", file=sys.stderr)
         return []
     return [row for row in rows if kind is None or row.get("type") == kind]
 

@@ -1,0 +1,361 @@
+{
+  "version": "1.0",
+  "source": "offmold revolution — 21 decided (17 kept, 4 skipped), 48 live screenshots",
+  "skip_bans": [
+    "No pure game-gimmick worlds when visitors came to read, evaluate, or act (Bruno Simon skip).",
+    "No noisy visual chaos or clashing effects with no clear focal anchor (Studio Dumbar / Nous skip).",
+    "No flashy generic agency formulas that substitute effects for spatial judgment (Cuberto skip).",
+    "No hard-gated non-skippable preloaders that stall on external assets (Lusion live stall).",
+    "No heavy scroll-coupled WebGL that breaks scrolling or hides scannable DOM text (Stripe Press / Bruno)."
+  ],
+  "axes": {
+    "spatial_hook": [
+      {
+        "id": "sweeping-ribbon",
+        "label": "Continuous sweeping vector/color ribbon weaving behind type & media across bands",
+        "origin": "Lusion",
+        "energies": ["sharp", "atmospheric", "playful"],
+        "jobs": ["portfolio", "showcase", "product"],
+        "polarity_pref": ["light"]
+      },
+      {
+        "id": "seam-straddler",
+        "label": "Sculptural photo or object straddling the horizontal seam between light & dark bands",
+        "origin": "makemepulse",
+        "energies": ["sharp", "quiet", "atmospheric"],
+        "jobs": ["portfolio", "editorial", "showcase", "product"],
+        "polarity_pref": ["light", "dark"]
+      },
+      {
+        "id": "shadow-over-type",
+        "label": "Elevated 3D/studio artifact casting a soft physical shadow directly onto flat editorial typography",
+        "origin": "Stripe Press",
+        "energies": ["quiet", "sharp"],
+        "jobs": ["editorial", "product", "showcase"],
+        "polarity_pref": ["light", "dark"]
+      },
+      {
+        "id": "slit-scrub-filmstrip",
+        "label": "Horizontal strip of narrow monochrome slices where active focus swells tall into full color",
+        "origin": "Aristide Benoist",
+        "energies": ["quiet", "sharp", "atmospheric"],
+        "jobs": ["portfolio", "showcase"],
+        "polarity_pref": ["dark"]
+      },
+      {
+        "id": "sparse-orbit-grid",
+        "label": "Asymmetric orbiting 0px project tiles with deliberate empty holes around one lone centered serif title",
+        "origin": "Studio Freight",
+        "energies": ["quiet", "sharp"],
+        "jobs": ["portfolio", "editorial", "showcase"],
+        "polarity_pref": ["light"]
+      },
+      {
+        "id": "cropped-watermark-numerals",
+        "label": "Colossal cropped display numerals/letters bleeding off viewport bottom behind staggered monochrome cards",
+        "origin": "Zajno",
+        "energies": ["sharp", "playful"],
+        "jobs": ["portfolio", "showcase", "product"],
+        "polarity_pref": ["light"]
+      },
+      {
+        "id": "diagonal-tension-wires",
+        "label": "Razor-thin 1px diagonal accent hairlines slicing across an atmospheric sculptural focal form",
+        "origin": "Dogstudio",
+        "energies": ["atmospheric", "sharp"],
+        "jobs": ["portfolio", "showcase"],
+        "polarity_pref": ["dark"]
+      },
+      {
+        "id": "asymmetric-gallery-filter",
+        "label": "Asymmetric 1/3 + 2/3 unboxed gallery rows paired with a floating natural-language sentence filter",
+        "origin": "Pentagram",
+        "energies": ["quiet", "sharp"],
+        "jobs": ["editorial", "portfolio", "showcase", "utility"],
+        "polarity_pref": ["light"]
+      },
+      {
+        "id": "per-word-chip-cluster",
+        "label": "Giant staggered hero headline where each word sits inside its own alternating pill or sharp-rect chip",
+        "origin": "ToyFight",
+        "energies": ["playful", "sharp"],
+        "jobs": ["portfolio", "product", "showcase"],
+        "polarity_pref": ["light"]
+      },
+      {
+        "id": "void-typography-plane",
+        "label": "Ultra-austere ~75% negative-space single-viewport asymmetric typographic grid",
+        "origin": "Cargo",
+        "energies": ["quiet", "sharp"],
+        "jobs": ["editorial", "utility", "portfolio", "product"],
+        "polarity_pref": ["dark", "light"]
+      },
+      {
+        "id": "hardware-monument-stillness",
+        "label": "Zero-chrome sculptural monochrome stack floating in massive open void with die-cut studio labeling",
+        "origin": "teenage engineering",
+        "energies": ["quiet", "sharp"],
+        "jobs": ["product", "showcase", "utility"],
+        "polarity_pref": ["dark", "light"]
+      }
+    ],
+    "surface_polarity": [
+      {
+        "id": "ice-white",
+        "polarity": "light",
+        "ground": "#f3f4f8",
+        "ink": "#0e1015",
+        "muted": "#5a5f70",
+        "label": "Cool ice-white studio (#f3f4f8) with crisp near-black ink (#0e1015)"
+      },
+      {
+        "id": "gallery-white",
+        "polarity": "light",
+        "ground": "#ffffff",
+        "ink": "#111111",
+        "muted": "#555555",
+        "label": "Pure gallery white (#ffffff) with sharp black ink (#111111)"
+      },
+      {
+        "id": "swiss-light-grey",
+        "polarity": "light",
+        "ground": "#efefef",
+        "ink": "#161616",
+        "muted": "#5c5c5c",
+        "label": "Matte Swiss light grey (#efefef) with deep charcoal ink (#161616)"
+      },
+      {
+        "id": "warm-bone",
+        "polarity": "light",
+        "ground": "#f5f2eb",
+        "ink": "#111111",
+        "muted": "#615d54",
+        "label": "Warm bone paper (#f5f2eb) with crisp black ink (#111111)"
+      },
+      {
+        "id": "matte-charcoal",
+        "polarity": "dark",
+        "ground": "#111111",
+        "ink": "#f2f2f2",
+        "muted": "#8a8a8e",
+        "label": "Matte charcoal (#111111) with soft off-white ink (#f2f2f2)"
+      },
+      {
+        "id": "pitch-black",
+        "polarity": "dark",
+        "ground": "#000000",
+        "ink": "#ededed",
+        "muted": "#7a7a7a",
+        "label": "Pure pitch black (#000000) with crisp off-white ink (#ededed)"
+      },
+      {
+        "id": "midnight-indigo",
+        "polarity": "dark",
+        "ground": "#101119",
+        "ink": "#f5f6fa",
+        "muted": "#7e8296",
+        "label": "Deep midnight indigo (#101119) with cool white ink (#f5f6fa)"
+      },
+      {
+        "id": "artifact-keyed-olive",
+        "polarity": "dark",
+        "ground": "#2f3226",
+        "ink": "#f3e9c8",
+        "muted": "#a8a387",
+        "label": "Artifact-keyed deep olive (#2f3226) shifting dynamically to match featured work"
+      }
+    ],
+    "accent_strategy": [
+      {
+        "id": "mono-photo-voltage",
+        "accent": "none (photography supplies 100% of color)",
+        "energies": ["quiet", "sharp", "atmospheric"],
+        "polarity_pref": ["light", "dark"]
+      },
+      {
+        "id": "vermilion-signal",
+        "accent": "#ff3b1d (vermilion red used strictly for monumental watermark or 1 key trigger)",
+        "energies": ["sharp", "playful"],
+        "polarity_pref": ["light", "dark"]
+      },
+      {
+        "id": "industrial-orange",
+        "accent": "#ff4d00 (hot signal orange for live dot, active switch, tiny key cues)",
+        "energies": ["sharp", "playful", "atmospheric"],
+        "polarity_pref": ["dark", "light"]
+      },
+      {
+        "id": "crimson-hairline",
+        "accent": "#c92a2a (razor crimson for 1px tension wires, micro periods, link underlines)",
+        "energies": ["atmospheric", "sharp", "quiet"],
+        "polarity_pref": ["dark", "light"]
+      },
+      {
+        "id": "cobalt-to-cyan-thread",
+        "accent": "#2e46f5 -> #7af7f0 (continuous spatial ribbon color shift)",
+        "energies": ["sharp", "atmospheric", "playful"],
+        "polarity_pref": ["light"]
+      },
+      {
+        "id": "brass-foil",
+        "accent": "#eccb55 (warm muted gold/brass ink for archival dark surfaces)",
+        "energies": ["quiet", "atmospheric"],
+        "polarity_pref": ["dark"]
+      },
+      {
+        "id": "pastel-chip-set",
+        "accent": "lavender #e8e4f5, blush #fbdbf7, highlighter #fff056, sage #edf3d4",
+        "energies": ["playful"],
+        "polarity_pref": ["light"]
+      }
+    ],
+    "type_system": [
+      {
+        "id": "single-grotesk-colossal",
+        "label": "Single geometric neo-grotesk carried by colossal scale jumps (-0.03em tracking, 0.92-1.02 leading)",
+        "energies": ["sharp", "quiet", "playful", "atmospheric"],
+        "jobs": ["portfolio", "product", "showcase", "utility", "editorial"]
+      },
+      {
+        "id": "editorial-serif-plus-bracket-mono",
+        "label": "High-contrast editorial serif titles (italic->upright active state) + uppercase bracketed [ MONO ] index chrome",
+        "energies": ["quiet", "sharp"],
+        "jobs": ["editorial", "product", "showcase", "portfolio"]
+      },
+      {
+        "id": "stacked-serif-plus-clean-sans",
+        "label": "Tightly stacked editorial serif sculpture (0.88-0.92 leading) + calm two-tone sans body prose",
+        "energies": ["atmospheric", "sharp", "quiet"],
+        "jobs": ["portfolio", "editorial", "showcase"]
+      },
+      {
+        "id": "lowercase-light-plus-caps-meta",
+        "label": "Light-weight lowercase geometric display staggered diagonally + crisp tiny bold uppercase meta captions",
+        "energies": ["quiet", "sharp"],
+        "jobs": ["portfolio", "product", "showcase"]
+      },
+      {
+        "id": "intentional-three-voice-clash",
+        "label": "Pixel/bitmap display + old-style editorial serif prose + technical monospace micro-chrome",
+        "energies": ["playful"],
+        "jobs": ["portfolio", "showcase", "product"]
+      },
+      {
+        "id": "swiss-serif-peripheral",
+        "label": "Classical old-style serif used uniformly across lone centered display title and tiny peripheral nav frame",
+        "energies": ["quiet", "sharp"],
+        "jobs": ["editorial", "portfolio", "utility"]
+      }
+    ],
+    "edge_chrome": [
+      {
+        "id": "zero-box-raw-museum",
+        "label": "0px sharp media edges, zero card wrappers, zero borders, bare text straight on canvas",
+        "energies": ["quiet", "sharp", "atmospheric"],
+        "jobs": ["editorial", "portfolio", "showcase", "product", "utility"]
+      },
+      {
+        "id": "capsules-only-for-actions",
+        "label": "Zero boxes around copy; crisp rounded-full capsules reserved strictly for real clickable controls",
+        "energies": ["sharp", "atmospheric", "playful"],
+        "jobs": ["portfolio", "product", "showcase", "utility"]
+      },
+      {
+        "id": "four-corner-micro-pins",
+        "label": "Minimal 4-corner or 6-point peripheral anchor chrome leaving the entire center viewport open",
+        "energies": ["quiet", "sharp", "atmospheric"],
+        "jobs": ["portfolio", "showcase", "editorial"]
+      },
+      {
+        "id": "bottom-utility-dock",
+        "label": "Slim hairline top bar paired with one compact floating bottom-center utility/filter dock",
+        "energies": ["quiet", "sharp", "playful"],
+        "jobs": ["editorial", "product", "showcase", "utility", "portfolio"]
+      },
+      {
+        "id": "vertical-topleft-stack",
+        "label": "Unadorned vertical top-left link stack leaving vast upper-right negative space",
+        "energies": ["sharp", "playful", "quiet"],
+        "jobs": ["editorial", "portfolio", "showcase"]
+      },
+      {
+        "id": "alternating-pill-rect-clash",
+        "label": "Intentional alternating full-pill and sharp-rectangle geometry across nav triggers and hero chips",
+        "energies": ["playful"],
+        "jobs": ["portfolio", "showcase", "product"]
+      }
+    ],
+    "motion_signature": [
+      {
+        "id": "heavy-inertial-scroll",
+        "label": "Silky Lenis-like inertial scroll with sparse fragment reveals and zero bouncy UI clutter",
+        "energies": ["quiet", "sharp", "atmospheric"],
+        "jobs": ["editorial", "portfolio", "product", "showcase", "utility"]
+      },
+      {
+        "id": "single-scale-tilt-intrusion",
+        "label": "One dramatic scroll-linked 3D scale/tilt frame that expands across the viewport to push copy aside",
+        "energies": ["sharp", "atmospheric"],
+        "jobs": ["portfolio", "product", "showcase"]
+      },
+      {
+        "id": "focus-to-color-swell",
+        "label": "Hovered/active slice swells taller and transitions from monochrome to full color synced to progress ruler",
+        "energies": ["quiet", "sharp"],
+        "jobs": ["portfolio", "showcase"]
+      },
+      {
+        "id": "parallax-watermark-drift",
+        "label": "Foreground cards glide smoothly at staggered vertical offsets over colossal slow-moving cropped typography",
+        "energies": ["sharp", "playful"],
+        "jobs": ["portfolio", "showcase", "product"]
+      },
+      {
+        "id": "sculptural-stillness",
+        "label": "Deliberate stillness — motion reserved strictly for subtle lighting shifts, state flips, or tactile hover",
+        "energies": ["quiet", "atmospheric"],
+        "jobs": ["editorial", "product", "utility"]
+      },
+      {
+        "id": "dual-mode-perspective-switch",
+        "label": "One crisp floating A | B switch that re-themes or shifts the entire site's viewing mode instantly",
+        "energies": ["sharp", "playful", "atmospheric"],
+        "jobs": ["portfolio", "product", "showcase", "utility"]
+      }
+    ],
+    "human_margin_detail": [
+      {
+        "id": "live-vertical-clock",
+        "label": "Vertical rotated live-ticking seconds clock pinned along the far right viewport edge"
+      },
+      {
+        "id": "superscript-counts",
+        "label": "Tiny superscript collection counts attached to nav links (e.g., Work (28), Notes (14))"
+      },
+      {
+        "id": "tick-bar-ruler",
+        "label": "Minimal centered top-edge vertical tick-bar ruler (||||||||) whose heights swell with active scroll focus"
+      },
+      {
+        "id": "radial-pie-dots",
+        "label": "Numbered slide indicators with a live radial pie-slice countdown timer fill"
+      },
+      {
+        "id": "keyboard-hint-chrome",
+        "label": "Subtle real keyboard shortcuts printed in chrome (e.g., [ESC] HOME, Press / for index)"
+      },
+      {
+        "id": "live-presence-dot",
+        "label": "Tiny understated live status pulse pinned to the upper-right margin"
+      },
+      {
+        "id": "echoed-footer-stamp",
+        "label": "Oversized stacked hero wordmark returning shrunk down as a crisp tiny stamp in the far footer corner"
+      },
+      {
+        "id": "comma-inline-nav",
+        "label": "Quiet comma-separated inline navigation (Work, Info, Notes, Index) instead of spaced pills"
+      }
+    ]
+  }
+}
